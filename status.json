@@ -1,0 +1,10 @@
+<!-- ============================= -->
+<!-- CRIE O ARQUIVO: status.json -->
+<!-- coloque na mesma pasta -->
+<!-- ============================= -->
+
+{
+  "DATA": "SEM DATA DE LANÇAMENTO",
+  "MAINTENANCE": "OFF",
+  "STATUS": "ON"
+}
